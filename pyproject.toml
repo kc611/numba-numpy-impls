@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "numba-numpy-impls"
+version = "0.1.0"
+description = "Small Numba-compatible implementations for NumPy features missing from nopython mode."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4,<3",
+    "numba>=0.65,<0.66",
+]
+
+[tool.setuptools.packages.find]
+include = ["numba_numpy_impls*"]
